@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Inter";
+  font-weight: 400;
+  src: url("../fonts/InterRegular.woff2");
+}
+
+@font-face {
+  font-family: "PT Serif";
+  font-weight: 700;
+  src: url("../fonts/PTSerifBold.woff2");
+}
