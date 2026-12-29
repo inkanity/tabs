@@ -35,6 +35,9 @@ body {
 }
 
 .page__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-bottom: var(--margin-bottom);
 }
 
@@ -42,7 +45,6 @@ body {
   font-weight: inherit;
   font-size: 16px;
   line-height: inherit;
-  margin-right: 12px;
   padding: 12px 24px;
   color: #2F2922;
   background-color: #EFE5D6;
@@ -58,13 +60,9 @@ body {
   cursor: default;
 }
 
-.page__tab:last-child {
-  margin-bottom: 0;
-}
-
 .page__tab-content {
   width: 100%;
-  height: 370px;
+  min-height: 370px;
   border: none;
 }
 
@@ -122,4 +120,38 @@ body {
   padding: 12px 24px;
   background-color: var(--dark-color);
   border-radius: 100px;
+}
+
+@media (max-width: 1160px) {
+  .page__tab-content {
+    height: 500px;
+  }
+
+  .tab__statistic {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 1070px) {
+  .page__tab-content {
+    height: 700px;
+  }
+
+  .tab {
+    flex-direction: column;
+  }
+
+  .tab__image {
+    width: 100%;
+  }
+}
+
+@media (max-width: 510px) {
+  .page__tab {
+    width: 100%;
+  }
+
+  .page__tab-content {
+    height: 850px;
+  }
 }
